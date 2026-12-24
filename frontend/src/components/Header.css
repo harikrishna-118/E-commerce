@@ -1,0 +1,116 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 5%;
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 25px;
+    font-weight: 800;
+    color: #153d35;
+    white-space: nowrap;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 12px;
+    max-width: 650px;
+    padding-left: 15px;
+    background: #f3f5f4;
+    border: 1px solid #e1e5e3;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.search-bar input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+.search-bar button,
+.signup-btn {
+    background: #153d35;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    cursor: pointer;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login-btn {
+    background: white;
+    border: 1px solid #153d35;
+    color: #153d35;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.signup-btn {
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.cart-btn,
+.username {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #153d35;
+}
+
+.cart-btn span {
+    background: #153d35;
+    color: white;
+    border-radius: 20px;
+    padding: 3px 7px;
+    font-size: 12px;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+    .header {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .search-bar {
+        order: 3;
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .login-btn,
+    .signup-btn {
+        padding: 8px 10px;
+    }
+}

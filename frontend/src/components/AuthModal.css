@@ -1,0 +1,88 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+.auth-modal {
+    position: relative;
+    background: white;
+    width: 420px;
+    max-width: 100%;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.auth-modal h2 {
+    color: #153d35;
+    margin-top: 0;
+}
+
+.auth-modal p {
+    font-size: 14px;
+    color: #666;
+}
+
+.auth-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.auth-modal label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-modal input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.auth-submit {
+    background: #153d35;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.switch-auth {
+    text-align: center;
+}
+
+.switch-auth button {
+    color: #18785e;
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-modal .auth-error {
+    color: #c0392b;
+}
+
+.auth-modal .auth-success {
+    color: #18785e;
+}
