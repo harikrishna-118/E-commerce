@@ -1,0 +1,2 @@
+/api/* https://e-commerce.hostless.app/api/:splat 200
+/* /index.html 200
